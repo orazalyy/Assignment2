@@ -1,4 +1,4 @@
-public abstract class Person implements Payable {
+public abstract class Person implements Payable, Comparable<Person> {
     private static int idGen = 1;
     private int id;
     private String name;
@@ -36,5 +36,8 @@ public abstract class Person implements Payable {
     @Override
     public String toString(){
         return (id + ". " + name + " " + surname);
+    }
+    public int compareTo(Person other){
+        return Double.compare(getPaymentAmount(), other.getPaymentAmount());
     }
 }

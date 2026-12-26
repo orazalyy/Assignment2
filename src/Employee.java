@@ -13,6 +13,9 @@ public class Employee extends Person{
         position = _pos;
     }
     public void setSalary(double _salary) {
+        if (_salary < 0) {
+            throw new IllegalArgumentException("Salary cannot be negative");
+        }
         salary = _salary;
     }
 
