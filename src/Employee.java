@@ -4,8 +4,8 @@ public class Employee extends Person{
     public Employee(){}
     public Employee(String _name, String _surname, String _pos, double _sal){
         super(_name, _surname);
-        position = _pos;
-        salary = _sal;
+        setPosition(_pos);
+        setSalary(_sal);
     }
 
     public double getSalary(){return salary;}
